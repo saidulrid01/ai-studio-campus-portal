@@ -1,0 +1,8 @@
+{
+	"appId": "com.afmc.campusapp",
+	"appName": "AFMC",
+	"webDir": "out",
+	"android": {
+		"allowMixedContent": true
+	}
+}

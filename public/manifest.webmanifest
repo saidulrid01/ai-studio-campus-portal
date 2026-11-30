@@ -1,0 +1,16 @@
+{
+  "name": "AFMC Campus Portal",
+  "short_name": "AFMC",
+  "description": "Armed Forces Medical College Campus Management Mobile App",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/afmc-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
